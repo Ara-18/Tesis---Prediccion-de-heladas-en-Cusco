@@ -1,0 +1,5 @@
+modelo,H_general: supera MCC y F1 a 24 h (cifras),H_general: supera MCC y F1 a 48 h (cifras),H_general: diferencia con IC que excluye 0,H2: MCC > 0 a 24 h,H2: MCC > 0 a 48 h,H3: MCC 48 h < MCC 24 h,H3: F1 48 h < F1 24 h
+Regresión logística,False,True,ninguna,True,True,True,True
+Random Forest,False,True,ninguna,True,True,True,True
+XGBoost,True,True,ninguna,True,True,True,True
+LSTM,True,True,ninguna,True,True,True,True

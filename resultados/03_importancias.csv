@@ -1,0 +1,97 @@
+horizonte,modelo,variable,importancia
+24 h,Regresión logística,tmin_f,-0.6038557753158255
+24 h,Regresión logística,tmax_f,0.03398069411313566
+24 h,Regresión logística,prec_f,-0.04099218608988197
+24 h,Regresión logística,rango_f,0.48558851707588846
+24 h,Regresión logística,tmin_lag1,-0.4525110748437096
+24 h,Regresión logística,tmin_lag2,0.06902174919802236
+24 h,Regresión logística,tmin_lag3,-0.05239427164677801
+24 h,Regresión logística,delta_tmin,-0.2834776248437285
+24 h,Regresión logística,tmin_media3,-0.3482677537480998
+24 h,Regresión logística,tmin_media7,-0.38557018964214557
+24 h,Regresión logística,tmin_min7,-0.9601846395127035
+24 h,Regresión logística,tmax_media3,-0.43280605492455443
+24 h,Regresión logística,prec_suma3,-0.0653169729106513
+24 h,Regresión logística,prec_suma7,-0.17614899420933303
+24 h,Regresión logística,doy_sin,0.08136854562393749
+24 h,Regresión logística,doy_cos,-0.5159406104478208
+24 h,Random Forest,tmin_f,0.12345239711944687
+24 h,Random Forest,tmax_f,0.014780862022697336
+24 h,Random Forest,prec_f,0.007507775494288918
+24 h,Random Forest,rango_f,0.024144751241421528
+24 h,Random Forest,tmin_lag1,0.07339983718474817
+24 h,Random Forest,tmin_lag2,0.028464747034614563
+24 h,Random Forest,tmin_lag3,0.032235885091545555
+24 h,Random Forest,delta_tmin,0.020575977752889982
+24 h,Random Forest,tmin_media3,0.15043127401747108
+24 h,Random Forest,tmin_media7,0.1672026952224515
+24 h,Random Forest,tmin_min7,0.24727174331611096
+24 h,Random Forest,tmax_media3,0.01839387272374652
+24 h,Random Forest,prec_suma3,0.011574539479522507
+24 h,Random Forest,prec_suma7,0.010478048901240915
+24 h,Random Forest,doy_sin,0.01931048906494987
+24 h,Random Forest,doy_cos,0.05077510433285369
+24 h,XGBoost,tmin_f,0.07545699924230576
+24 h,XGBoost,tmax_f,0.008736642077565193
+24 h,XGBoost,prec_f,0.015248065814375877
+24 h,XGBoost,rango_f,0.009405858814716339
+24 h,XGBoost,tmin_lag1,0.011243774555623531
+24 h,XGBoost,tmin_lag2,0.009604725986719131
+24 h,XGBoost,tmin_lag3,0.009161856025457382
+24 h,XGBoost,delta_tmin,0.013605345040559769
+24 h,XGBoost,tmin_media3,0.16381147503852844
+24 h,XGBoost,tmin_media7,0.0663192942738533
+24 h,XGBoost,tmin_min7,0.5545764565467834
+24 h,XGBoost,tmax_media3,0.011349608190357685
+24 h,XGBoost,prec_suma3,0.010227491147816181
+24 h,XGBoost,prec_suma7,0.011780960485339165
+24 h,XGBoost,doy_sin,0.011676979251205921
+24 h,XGBoost,doy_cos,0.017794497311115265
+48 h,Regresión logística,tmin_f,-0.21826919757740354
+48 h,Regresión logística,tmax_f,0.3019445482431686
+48 h,Regresión logística,prec_f,-0.37155727374397796
+48 h,Regresión logística,rango_f,0.3986555762577657
+48 h,Regresión logística,tmin_lag1,-0.14579271244977296
+48 h,Regresión logística,tmin_lag2,-0.04715999885878596
+48 h,Regresión logística,tmin_lag3,0.17637637287315663
+48 h,Regresión logística,delta_tmin,-0.1357563109227304
+48 h,Regresión logística,tmin_media3,-0.1450539794948937
+48 h,Regresión logística,tmin_media7,-0.3097428939989766
+48 h,Regresión logística,tmin_min7,-1.5015727070519056
+48 h,Regresión logística,tmax_media3,-0.7249723080609979
+48 h,Regresión logística,prec_suma3,0.06477892180598915
+48 h,Regresión logística,prec_suma7,-0.36287941637021653
+48 h,Regresión logística,doy_sin,0.16977409322387288
+48 h,Regresión logística,doy_cos,-0.8824516190174232
+48 h,Random Forest,tmin_f,0.09320549996985639
+48 h,Random Forest,tmax_f,0.010353899687580636
+48 h,Random Forest,prec_f,0.0037731067727459844
+48 h,Random Forest,rango_f,0.016197501601099666
+48 h,Random Forest,tmin_lag1,0.05610508263110838
+48 h,Random Forest,tmin_lag2,0.027027943483810823
+48 h,Random Forest,tmin_lag3,0.03127755375211237
+48 h,Random Forest,delta_tmin,0.013511979963865038
+48 h,Random Forest,tmin_media3,0.1425452657932625
+48 h,Random Forest,tmin_media7,0.20947643721068074
+48 h,Random Forest,tmin_min7,0.26476638638136835
+48 h,Random Forest,tmax_media3,0.015203703682072505
+48 h,Random Forest,prec_suma3,0.008839691427551113
+48 h,Random Forest,prec_suma7,0.012700074230706623
+48 h,Random Forest,doy_sin,0.019790335484037188
+48 h,Random Forest,doy_cos,0.07522553792814184
+48 h,XGBoost,tmin_f,0.059966493397951126
+48 h,XGBoost,tmax_f,0.009427923709154129
+48 h,XGBoost,prec_f,0.01843288727104664
+48 h,XGBoost,rango_f,0.01043455395847559
+48 h,XGBoost,tmin_lag1,0.009080246090888977
+48 h,XGBoost,tmin_lag2,0.010021251626312733
+48 h,XGBoost,tmin_lag3,0.010510438121855259
+48 h,XGBoost,delta_tmin,0.012706693261861801
+48 h,XGBoost,tmin_media3,0.12201938778162003
+48 h,XGBoost,tmin_media7,0.1601964235305786
+48 h,XGBoost,tmin_min7,0.4768751263618469
+48 h,XGBoost,tmax_media3,0.012723281979560852
+48 h,XGBoost,prec_suma3,0.011463758535683155
+48 h,XGBoost,prec_suma7,0.012662384659051895
+48 h,XGBoost,doy_sin,0.01654530130326748
+48 h,XGBoost,doy_cos,0.04693395271897316

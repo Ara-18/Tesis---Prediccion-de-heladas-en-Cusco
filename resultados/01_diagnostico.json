@@ -1,0 +1,39 @@
+{
+  "archivos": 9,
+  "filas_crudas": 158192,
+  "fechas_invalidas": 0,
+  "duplicados_exactos": 18475,
+  "valores_-99.9": {
+    "prec": 9948,
+    "tmax": 60361,
+    "tmin": 61960
+  },
+  "filas_sin_duplicados": 139717,
+  "conflictos_misma_fecha": 0,
+  "reglas_fisicas_incumplidas": {
+    "prec_negativa": 0,
+    "prec_mayor_150": 0,
+    "tmax_fuera_-5_35": 0,
+    "tmin_fuera_-20_25": 0,
+    "tmin_mayor_tmax": 0
+  },
+  "dia_mas_frio": {
+    "estacion": "Ccatcca",
+    "fecha": "1982-07-21",
+    "tmin": -13.2
+  },
+  "atipicos_iqr_pct": {
+    "prec": 17.4,
+    "tmax": 0.1,
+    "tmin": 0.6
+  },
+  "filas_dataset_final": 30681,
+  "nulos_finales_pct": {
+    "prec": 0.22,
+    "tmax": 0.68,
+    "tmin": 0.78,
+    "rango_termico": 1.03,
+    "helada": 0.78
+  },
+  "archivos_recientes": 0
+}

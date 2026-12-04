@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+xgboost>=2.0
+torch>=2.2          # LSTM (en Colab ya viene instalado)
+nbformat>=5.9       # construir_notebook.py
+nbconvert>=7.0      # ejecutar_cuadernos.py
+ipykernel>=6.29

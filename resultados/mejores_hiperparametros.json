@@ -1,0 +1,52 @@
+{
+  "Regresión logística | 24 h": {
+    "C": 0.01,
+    "auc_pr_validacion": 0.783,
+    "umbral": 0.7799999999999999
+  },
+  "Random Forest | 24 h": {
+    "min_samples_leaf": 3,
+    "max_depth": null,
+    "auc_pr_validacion": 0.7972,
+    "umbral": 0.5399999999999999
+  },
+  "XGBoost | 24 h": {
+    "max_depth": 4,
+    "learning_rate": 0.03,
+    "auc_pr_validacion": 0.8011,
+    "umbral": 0.83
+  },
+  "Regresión logística | 48 h": {
+    "C": 1,
+    "auc_pr_validacion": 0.7031,
+    "umbral": 0.74
+  },
+  "Random Forest | 48 h": {
+    "min_samples_leaf": 10,
+    "max_depth": null,
+    "auc_pr_validacion": 0.7146,
+    "umbral": 0.6399999999999999
+  },
+  "XGBoost | 48 h": {
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "auc_pr_validacion": 0.7115,
+    "umbral": 0.7899999999999999
+  },
+  "LSTM | 24 h": {
+    "hidden": 32,
+    "dropout": 0.3,
+    "auc_pr_validacion": 0.8076,
+    "umbral": 0.8099999999999999,
+    "epocas": 45,
+    "ventana_dias": 7
+  },
+  "LSTM | 48 h": {
+    "hidden": 64,
+    "dropout": 0.1,
+    "auc_pr_validacion": 0.7372,
+    "umbral": 0.7799999999999999,
+    "epocas": 37,
+    "ventana_dias": 7
+  }
+}
